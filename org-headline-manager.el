@@ -1,3 +1,5 @@
+;;; org-headline-manager.el -*- lexical-binding: t -*-
+
 (defun extract-words ()
   "Extract words from text, classified as Latin and non-Latin."
   (interactive)
@@ -289,3 +291,5 @@ Ignores SCHEDULED/DEADLINE properties and priorities."
 (define-key my-headlines-map (kbd "h") 'extract-han-characters)
 
 (provide 'org-headline-manager)
+
+;;; org-headline-manage.el ends here
